@@ -9,6 +9,6 @@ This is where you will be able to find instructions on using the installer, boot
 ## Overview of this wiki
 
 * [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
-* [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
-* [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
-* [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
+* [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
+* [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General)
+* [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced)
