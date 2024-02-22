@@ -21,6 +21,11 @@ Alternatively, to connect to a WiFi, you may use `wifi-menu` with the following 
 sudo wifi-menu wlan0
 ```
 
+For Bluetooth, if it doesnt start, manually start it using the following command:
+```
+sudo /usr/local/bin/bt_ap6275p.sh
+```
+
 ## Troubleshooting
 
 Here are some commands that may help you with troubleshooting:
