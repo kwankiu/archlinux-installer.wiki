@@ -13,8 +13,6 @@ Images for Khadas Edge 2 are available on [OOWOW](https://docs.khadas.com/softwa
 ### For all devices
 You may also download our [prebuilt image](https://github.com/kwankiu/archlinux-installer-rock5/releases/latest) and flash it (using [RPI Imager](https://www.raspberrypi.com/software/), [balenaEtcher](https://etcher.balena.io/), etc) to your storage device.
 
-  More details can be found at our [wiki](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer).
-
 ## Running the script (Advanced)
 
 You can build your own image or flash our Installer to your disk directly by executing the following command:
