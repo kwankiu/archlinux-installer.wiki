@@ -5,7 +5,9 @@ Install using `arch-rock-config`
 ```
 arch-rock-config install chromium
 ```
-Alternatively, you can install it manually with the package `chromium-mpp` from 7Ji repo (requires [additional configuration](https://github.com/7Ji-PKGBUILDs/chromium-mpp/blob/master/README.md))
+
+Alternatively, you can install it manually with the package `chromium-mpp` from 7Ji repo (requires [additional configuration](https://github.com/7Ji-PKGBUILDs/chromium-mpp/blob/master/README.md)).
+
 
 ## Edge2 Known Issues
 Currently, WiFi will get disconnected after installation.
