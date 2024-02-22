@@ -37,18 +37,31 @@ print system log entries
 sudo journalctl
 ```
 
-### WiFi
+### Network / WiFi
 
+list all available network interface
 ```
-cat etc/NetworkManager/conf.d/wifi_backend.conf
+ls /sys/class/net/
 ```
 
+print status of NetworkManager
 ```
 sudo systemctl status NetworkManager
 ```
 
+print configuration of NetworkManager
+```
+NetworkManager --print-config
+```
+
 ### Bluetooth
 
+print status of Bluetooth
+```
+sudo systemctl status bluetooth
+```
+
+for AP6275P
 ```
 cat /usr/lib/systemd/system/bt_ap6275p.service
 ```
@@ -56,8 +69,3 @@ cat /usr/lib/systemd/system/bt_ap6275p.service
 ```
 sudo systemctl status bt_ap6275p.service
 ```
-
-```
-sudo systemctl status bluetooth
-```
-
