@@ -20,7 +20,7 @@ You might need to remove the configuation files from `netctl` for WiFi to work w
 sudo rm -rf /etc/netctl/*
 ```
 
-If you do not use `netctl` (note that `wifi-menu` requires `netctl` to work), you may also remove it with the following command:
+If you do not use `netctl`, you may also remove it with the following command (note that `wifi-menu` requires `netctl` to work):
 ```
 sudo pacman -R netctl
 ```
