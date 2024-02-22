@@ -20,3 +20,31 @@ Alternatively, to connect to a WiFi, you may use `wifi-menu` with the following 
 ```
 sudo wifi-menu wlan0
 ```
+
+## Troubleshooting
+
+Here are some commands that may be useful for troubleshooting:
+
+WiFi:
+
+```
+cat etc/NetworkManager/conf.d/wifi_backend.conf
+```
+
+```
+sudo systemctl status NetworkManager
+```
+
+Bluetooth
+
+```
+cat /usr/lib/systemd/system/bt_ap6275p.service
+```
+
+```
+sudo systemctl status bt_ap6275p.service
+```
+
+```
+sudo systemctl status bluetooth
+```
