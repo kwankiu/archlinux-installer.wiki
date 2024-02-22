@@ -5,7 +5,7 @@ Install using `arch-rock-config`
 ```
 arch-rock-config install chromium
 ```
-For wayland, if chromium does not launch after installation, this can be fixed by logout the system and login again.
+For Wayland, if chromium does not launch after installation, this can be fixed by logout the system and login again.
 
 Alternatively, you can install it manually with the package `chromium-mpp` from 7Ji repo (requires [additional configuration](https://github.com/7Ji-PKGBUILDs/chromium-mpp/blob/master/README.md)).
 
