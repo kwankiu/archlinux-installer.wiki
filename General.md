@@ -66,11 +66,7 @@ print status of Bluetooth
 sudo systemctl status bluetooth
 ```
 
-for AP6275P
-```
-cat /usr/lib/systemd/system/bt_ap6275p.service
-```
-
+for AP6275P Bluetooth
 ```
 sudo systemctl status bt_ap6275p.service
 ```
