@@ -45,6 +45,10 @@ print system log entries
 ```
 sudo journalctl
 ```
+save system log entries to `log.txt`
+```
+sudo journalctl > log.txt
+```
 
 ### Network / WiFi
 
