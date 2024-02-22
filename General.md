@@ -23,7 +23,17 @@ sudo wifi-menu wlan0
 
 ## Troubleshooting
 
-Here are some commands that may be useful for troubleshooting:
+Here are some commands that may help you with troubleshooting:
+
+System
+
+```
+sudo dmesg
+```
+
+```
+sudo journalctl
+```
 
 WiFi:
 
@@ -49,12 +59,3 @@ sudo systemctl status bt_ap6275p.service
 sudo systemctl status bluetooth
 ```
 
-System
-
-```
-sudo dmesg
-```
-
-```
-sudo journalctl
-```
