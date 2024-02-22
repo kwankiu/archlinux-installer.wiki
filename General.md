@@ -48,3 +48,13 @@ sudo systemctl status bt_ap6275p.service
 ```
 sudo systemctl status bluetooth
 ```
+
+System
+
+```
+sudo dmesg
+```
+
+```
+sudo journalctl
+```
