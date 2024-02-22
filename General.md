@@ -15,6 +15,14 @@ Currently, on the Khadas Edge 2 (this may apply to other devices with AP6275P as
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default.
 
 You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings.
+```
+sudo rm -rf /etc/netctl/*
+```
+
+If you do not use netctl, you may also remove it with the following command:
+```
+sudo pacman -R netctl
+```
 
 Alternatively, to connect to a WiFi, you may use `wifi-menu` with the following command:
 ```
