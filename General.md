@@ -14,7 +14,7 @@ Alternatively, you can install it manually with the package `chromium-mpp` from 
 Currently, on the Khadas Edge 2 (this may apply to other devices with AP6275P as well) the WiFi will get disconnected after installation.
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default.
 
-You might need to remove the configuation files from `netctl` for WiFi to work with GUI.
+You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings.
 
 Alternatively, to connect to WiFi, you may use `wifi-menu` using the following command:
 ```
