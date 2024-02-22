@@ -36,6 +36,10 @@ print system diagnostic messages
 ```
 sudo dmesg
 ```
+save system diagnostic messages to `dmesg.txt`
+```
+sudo dmesg > dmesg.txt
+```
 
 print system log entries
 ```
