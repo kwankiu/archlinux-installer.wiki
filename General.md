@@ -16,7 +16,7 @@ There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we a
 
 You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings.
 
-Alternatively, to connect to WiFi, you may use `wifi-menu` using the following command:
+Alternatively, to connect to a WiFi, you may use `wifi-menu` with the following command:
 ```
 sudo wifi-menu wlan0
 ```
