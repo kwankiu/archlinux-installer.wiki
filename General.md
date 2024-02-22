@@ -25,17 +25,19 @@ sudo wifi-menu wlan0
 
 Here are some commands that may help you with troubleshooting:
 
-System
+### System
 
+print system diagnostic messages
 ```
 sudo dmesg
 ```
 
+print system log entries
 ```
 sudo journalctl
 ```
 
-WiFi:
+### WiFi
 
 ```
 cat etc/NetworkManager/conf.d/wifi_backend.conf
@@ -45,7 +47,7 @@ cat etc/NetworkManager/conf.d/wifi_backend.conf
 sudo systemctl status NetworkManager
 ```
 
-Bluetooth
+### Bluetooth
 
 ```
 cat /usr/lib/systemd/system/bt_ap6275p.service
