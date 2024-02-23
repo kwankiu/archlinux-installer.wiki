@@ -14,7 +14,7 @@ Alternatively, you can install it manually with the package `chromium-mpp` from 
 Currently, on the Khadas Edge 2 (probably the Orange Pi 5 Series as well) the WiFi will get disconnected after installation.
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default. 
 
-Note: it seems like may not work in linux-rockchip-joshua (5.10.160), you may need to manually update to linux-rockchip-joshua-git (5.10.198).
+Note: it seems like this method may not work on linux-rockchip-joshua (5.10.160), you may need to manually update to linux-rockchip-joshua-git (5.10.198).
 
 ### Fix for GUI WiFi settings
 You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings (note: this will remove profiles created with `wifi-menu`).
