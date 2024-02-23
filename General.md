@@ -35,6 +35,8 @@ Bluetooth issues has been fixed in [b05-1](https://github.com/kwankiu/archlinux-
 sudo /usr/local/bin/bt_ap6275p.sh
 ```
 
+### Orange Pi 5 bootloader issues
+
 ## Troubleshooting
 
 Here are some commands that may help you with troubleshooting:
