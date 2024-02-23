@@ -11,5 +11,5 @@ This is where you will be able to find instructions on using the installer, boot
 * [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer) - Where can I get this installer? How to flash image?
 * [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation) - There are so many install options. Which one should I pick?
 * [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General) - I have installed it, now what? How do I troubleshoot an issue?
-* [Configuation Utility](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General) - 
+* [Configuration Utility](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Configuration-Utility) - How do I configure my system? Is there a tool like [armbian-config](https://github.com/armbian/config), [rsetup](https://docs.radxa.com/en/radxa-os/rsetup/rsetup-tool), or [raspi-config](https://www.raspberrypi.com/documentation/computers/configuration.html)?
 * [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced) - I know Arch Linux! I want to build my own image! I want to play with linux command & coding!
