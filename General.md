@@ -15,7 +15,7 @@ Currently, on the Khadas Edge 2 (probably the Orange Pi 5 Series as well) the Wi
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default.
 
 ### Fix for GUI WiFi settings
-You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings.
+You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings (note: this will remove profiles created with `wifi-menu`).
 ```
 sudo rm -rf /etc/netctl/*
 ```
