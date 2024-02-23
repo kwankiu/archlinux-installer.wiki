@@ -6,6 +6,11 @@ This is where you will be able to find instructions on using the installer, boot
 ### This project ([archlinux-installer-rock5](https://github.com/kwankiu/archlinux-installer-rock5)) is a community-built Arch Linux Installer for ARM (Aarch64) based devices
 ### With main focus on the Radxa Rock 5 and RK3588
 
+### Supported devices:
+- Radxa Rock 5 series (Rock 5A and Rock 5B)
+- Orange Pi 5 series ([Needs Testing](https://github.com/kwankiu/archlinux-installer-rock5/discussions)|[Known Issues](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General#known-issues))
+- Khadas Edge 2 ([Known Issues](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General#known-issues))
+
 ## Overview of this wiki
 
 * [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer) - Where can I get this installer? How to flash image?
