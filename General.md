@@ -26,6 +26,7 @@ Alternatively, to connect to a WiFi, you may use with the following command:
 sudo wifi-menu wlan0
 ```
 
+### Bluetooth
 Bluetooth should be fixed in [b05-1](https://github.com/kwankiu/archlinux-installer-rock5/releases/tag/b05), if it doesn't work, it is possible to start bluetooth manually using the following command:
 ```
 sudo /usr/local/bin/bt_ap6275p.sh
