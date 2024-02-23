@@ -1,1 +1,0 @@
-![alt archlinux-arm logo](https://archlinuxarm.org/public/images/alarm.png)
