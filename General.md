@@ -27,7 +27,7 @@ sudo wifi-menu wlan0
 ```
 
 ### Bluetooth
-Bluetooth should be fixed in [b05-1](https://github.com/kwankiu/archlinux-installer-rock5/releases/tag/b05), if it doesn't work, it is possible to start bluetooth manually using the following command:
+Bluetooth issues has been fixed in [b05-1](https://github.com/kwankiu/archlinux-installer-rock5/releases/tag/b05), if it doesn't work, it is possible to start bluetooth manually using the following command:
 ```
 sudo /usr/local/bin/bt_ap6275p.sh
 ```
