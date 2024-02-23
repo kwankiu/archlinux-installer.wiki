@@ -9,7 +9,8 @@ For Wayland, if chromium does not launch after installation, this can be fixed b
 
 Alternatively, you can install it manually with the package `chromium-mpp` from 7Ji repo (requires [additional configuration](https://github.com/7Ji-PKGBUILDs/chromium-mpp/blob/master/README.md)).
 
-
+## Known Issues
+### AP6275P WiFi + BT Module (Khadas Edge 2 & Orange Pi 5 Series)
 ## Edge2 Known Issues
 Currently, on the Khadas Edge 2 (probably other devices with AP6275P as well) the WiFi will get disconnected after installation.
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default.
