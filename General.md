@@ -26,7 +26,7 @@ Alternatively, to connect to a WiFi, you may use with the following command:
 sudo wifi-menu wlan0
 ```
 
-Bluetooth should be working since b05-1, if it doesn't start, it is possible to manually start it using the following command:
+Bluetooth should be working since `b05-1`, if it doesn't start, it is possible to manually start it using the following command:
 ```
 sudo /usr/local/bin/bt_ap6275p.sh
 ```
