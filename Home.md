@@ -8,7 +8,7 @@ This is where you will be able to find instructions on using the installer, boot
 
 ## Overview of this wiki
 
-* [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
-* [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
-* [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General)
-* [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced)
+* [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer) - Where can I get this installer? How to flash image?
+* [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation) - There are so many install options. Which one should I pick?
+* [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General) - I have installed it, now what? How do I troubleshoot an issue?
+* [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced) - I know Arch Linux! I want to build my own image! I want to play with commands and coding.
