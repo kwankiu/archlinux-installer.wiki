@@ -23,7 +23,7 @@ You may need to remove the configuation files from `netctl` for WiFi to work wit
 sudo rm -rf /etc/netctl/*
 ```
 
-### Using `wifi-menu`
+### Connect to WiFi using `wifi-menu`
 Alternatively, to connect to a WiFi, you may use with the following command:
 ```
 sudo wifi-menu wlan0
