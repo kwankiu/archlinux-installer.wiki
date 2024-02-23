@@ -11,18 +11,13 @@ Alternatively, you can install it manually with the package `chromium-mpp` from 
 
 ## Known Issues
 ### AP6275P WiFi + BT Module (Khadas Edge 2 & Orange Pi 5 Series)
-Currently, on the Khadas Edge 2 (probably other devices such as Orange Pi 5 Series as well) the WiFi will get disconnected after installation.
+Currently, on the Khadas Edge 2 (probably the Orange Pi 5 Series as well) the WiFi will get disconnected after installation.
 There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we are using `iwd` by default.
 
 ### Fix for GUI WiFi settings
 You might need to remove the configuation files from `netctl` for WiFi to work with NetworkManager / your Desktop Environment's WiFi settings.
 ```
 sudo rm -rf /etc/netctl/*
-```
-
-If you do not use `netctl`, you may also remove it with the following command (note that `wifi-menu` requires `netctl` to work):
-```
-sudo pacman -R netctl
 ```
 
 ### Using `wifi-menu`
