@@ -10,6 +10,9 @@ For Wayland, if chromium does not launch after installation, this can be fixed b
 Alternatively, you can install it manually with the package `chromium-mpp` from 7Ji repo (requires [additional configuration](https://github.com/7Ji-PKGBUILDs/chromium-mpp/blob/master/README.md)).
 
 ## Known Issues
+### RTL8852BE (Radxa A8 Module) Bluetooth
+Note: it seems like there may be issues with bluetooth on linux-radxa-rkbsp5-git (5.10.160), consider using linux-rockchip-joshua (5.10.160) if you need bluetooth.
+
 ### AP6275P WiFi + BT Module (Khadas Edge 2 & Orange Pi 5 Series)
 Currently, on the Khadas Edge 2 (probably the Orange Pi 5 Series as well) the WiFi may get disconnected after installation.
 
