@@ -1,3 +1,4 @@
+## TO BE UPDATED
 # Installation
 
 1. Power ON your Rock 5 / RK3588 Device with the **Storage Device** and **Ethernet Cable (or WiFi Card)** plugged in .
