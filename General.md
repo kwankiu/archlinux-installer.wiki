@@ -32,9 +32,7 @@ sudo /usr/local/bin/bt_ap6275p.sh
 ```
 
 ### Orange Pi 5 bootloader issues
-Note: This issue doesn't seems to affect the Orange PI 5B as it does not have a SPI bootloader.
-
-Since, Orange Pi 5 has a SPI bootloader, it is required to flash the bootloader from the original Orange Pi OS before using this image.
+This is due to u-boot not being packed with the older images, fixed in [b06-dev](https://github.com/kwankiu/archlinux-installer-rock5/releases/tag/b06-dev)
 
 (source: https://www.reddit.com/r/OrangePI/comments/1atrn4p/comment/krq97g4/?context=3)
 
