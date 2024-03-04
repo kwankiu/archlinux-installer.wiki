@@ -20,7 +20,7 @@ There seems to be issues with NetworkManager on `wpa_supplicant`, therefore we a
 
 
 #### Connect to WiFi using `wifi-menu` 
-In case GUI WiFi Settings doesn’t work, you can connect to a WiF using the following command:
+In case GUI WiFi Settings doesn’t work, you can connect to a WiFi using the following command:
 ```
 sudo wifi-menu wlan0
 ```
