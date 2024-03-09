@@ -11,6 +11,7 @@ Alternatively, you can install it manually with the package `chromium-mpp` from 
 
 ## Arch Linux ARM (ALARM) Official Pacman Repository issues
 For some reason, Arch Linux ARM (ALARM) Official Pacman Repository can break sometimes when you install or update anything with pacman at a good timing that they are updating packages. 
+
 If you see an error message like `invalid or corrupted package (PGP signature)`, run the following command:
 ```
 sudo pacman-key --populate
