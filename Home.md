@@ -3,13 +3,25 @@ This is where you will be able to find instructions on using the installer, boot
 
 ## About this project
 ![alt archlinux-arm logo](https://archlinuxarm.org/public/images/alarm.png)
-### This project ([archlinux-installer-rock5](https://github.com/kwankiu/archlinux-installer-rock5)) is a community-built Arch Linux Installer for ARM (Aarch64) based devices
-### With main focus on the Radxa Rock 5 and RK3588
+### This project ([archlinux-installer](https://github.com/kwankiu/archlinux-installer)) is a community-built Arch Linux Installer for ARM (Aarch64) based devices
 
-### Supported devices:
-- Radxa Rock 5 series (Rock 5A and Rock 5B)
-- Orange Pi 5 series ([Needs Testing](https://github.com/kwankiu/archlinux-installer-rock5/discussions)|[Known Issues](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General#known-issues))
-- Khadas Edge 2 ([Known Issues](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General#known-issues))
+## Supported devices:
+### Rockchip
+- Radxa Rock 5 series (Rock 5A/5B/5B Plus/5C/5D/ITX/CM5/NX5)
+- Radxa Zero 3 Series (Zero 3W/3E)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
+
+- Orange Pi 5 series (Orange Pi 5/5B/5 Plus/5 Pro)
+- Khadas Edge Series (Edge 1/2)
+- NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
+
+### Raspberry Pi (boardcom)
+- Raspberry Pi (4B/5B/Zero 2W & other aarch64 model)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
+### Asahi (apple silicon)
+- Asahi (Apple Silicon Macs)
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ## Overview of this wiki
 
