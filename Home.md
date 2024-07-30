@@ -40,7 +40,7 @@ This is where you will be able to find instructions on using the installer, boot
 - Asahi (Apple Silicon Macs)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
-### More
+### More Platforms / Devices
 Adding support to a device/platform would requires some amount of work depending on the current software support status (open source? bootloader? kernel? drivers? requires any post installation? etc.) of that platform. There are a few ways to get your device/platform supported by this installer.
 
 #### 1. Reaching out to project maintainer
