@@ -36,4 +36,4 @@ bash  <(curl  -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installe
 
 ```
 
-  More details can be found at our [wiki](https://github.com/kwankiu/archlinux-installer/wiki/Advanced).
+  Usage can be found at [Advanced](https://github.com/kwankiu/archlinux-installer/wiki/Advanced).
