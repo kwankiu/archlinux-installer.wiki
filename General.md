@@ -18,8 +18,6 @@ sudo pacman-key --populate
 ```
 
 ## Known Issues
-### RTL8852BE (Radxa A8 Module) Bluetooth
-Note: it seems like there may be issues with bluetooth on linux-radxa-rkbsp5-git (5.10.160), consider using linux-rockchip-joshua (5.10.160) if you need bluetooth.
 
 ### AP6275P WiFi + BT Module (Khadas Edge 2 & Orange Pi 5 Series)
 
@@ -38,11 +36,6 @@ Bluetooth issues has been fixed in [b05-1](https://github.com/kwankiu/archlinux-
 ```
 sudo /usr/local/bin/bt_ap6275p.sh
 ```
-
-### Orange Pi 5 bootloader issues
-This is due to u-boot not being packed with the older images, fixed in [b06-dev](https://github.com/kwankiu/archlinux-installer-rock5/releases/tag/b06-dev)
-
-(source: https://www.reddit.com/r/OrangePI/comments/1atrn4p/comment/krq97g4/?context=3)
 
 ## Troubleshooting
 
