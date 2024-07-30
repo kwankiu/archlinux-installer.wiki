@@ -1,9 +1,9 @@
 ## Installing hardware accelerated chromium
 Rockchip SoC requires a patched version of chromium to support hardware video acceleration.
 
-Install using `arch-rock-config`
+Install using `acu`
 ```
-arch-rock-config install chromium
+acu install chromium
 ```
 For Wayland, if chromium does not launch after installation, this can be fixed by logout the system and login again.
 
