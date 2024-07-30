@@ -6,7 +6,10 @@ Boot to the image you just flashed, the system may reboot once to install some r
 
 ### Option 2 : Run the installer manually (Advanced)
 
-1. From a clean Arch Linux ARM rootfs, install `dialog` (TUI Support), `wpa_supplicant` (WiFi Support), and `growpart` (Resize Partition)
+1. Start from a clean Arch Linux ARM rootfs, optionally install:
+- `dialog` (TUI Support)
+- `wpa_supplicant` (WiFi Support)
+- `growpart` (Resize Partition)
 2. Login as `root`
 3. Get this installer
 ```
