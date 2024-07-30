@@ -1,6 +1,4 @@
-## TO BE UPDATED
 # Installation
-
 ## Launch the installer
 
 ### Option 1 : Bootable images
