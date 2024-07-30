@@ -20,8 +20,11 @@ There are no images available for Asahi.
 
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
-### For other devices
+### For All devices
+
 Our [prebuilt image](https://github.com/kwankiu/archlinux-installer/releases/latest) are available for downloads, you can flash it (using [RPI Imager](https://www.raspberrypi.com/software/), [balenaEtcher](https://etcher.balena.io/), etc) to your storage device.
+
+
 
 ## The `create-installation-media` tool (Advanced)
 
