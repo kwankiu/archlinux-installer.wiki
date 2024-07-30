@@ -4,6 +4,7 @@ This is where you will be able to find instructions on using the installer, boot
 ## About this project
 ![alt archlinux-arm logo](https://archlinuxarm.org/public/images/alarm.png)
 ### This project ([archlinux-installer](https://github.com/kwankiu/archlinux-installer)) is a community-built Arch Linux Installer for ARM (Aarch64) based devices
+![Buy me a coffee](https://img.shields.io/badge/Sponsor%20This%20Project-4CAD50?link=https://github.com/sponsors/kwankiu)
 
 ## Supported devices:
 ### Rockchip
