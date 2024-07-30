@@ -2,7 +2,28 @@
 # Installation
 
 ## Launch the installer
+
+### Option 1 : Bootable images
 Boot to the image you just flashed, the system may reboot once to install some required packages, then you should be welcomed with the installer's main menu.
+
+### Option 2 : Run the installer manually (Advanced)
+
+1. From a clean Arch Linux ARM rootfs, install `dialog` (TUI Support), `wpa_supplicant` (WiFi Support), and `growpart` (Resize Partition)
+2. Login as `root`
+3. Get this installer
+```
+# Download the Installer 
+curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/arch-installer /usr/bin/installer
+curl -LO https://raw.githubusercontent.com/kwankiu/acu/main/acu /usr/bin/acu
+chmod +x /usr/bin/*
+# Download Installer Configuration File
+mkdir -p /usr/lib/installer/.acu/config
+curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml /usr/lib/installer/.acu/config/config.yaml
+```
+# Run this installer
+```
+installer
+```
 
 ## Connect to a network
 - If you are using Ethernet, wait until you see `Internet Connected` on the top right corner.
