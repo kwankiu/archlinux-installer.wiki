@@ -1,6 +1,17 @@
 ## TO BE UPDATED
 # Installation
 
-![](https://i.imgur.com/8Thxavh.gif)
+Updates
+![](https://i.imgur.com/WC7ZbyF.gif)
 
-![](https://i.imgur.com/SwwXaMh.gif)
+WiFi
+![](https://i.imgur.com/r7PY76a.gif)
+
+User
+![](https://i.imgur.com/VTOoRYa.gif)
+
+Kernel
+![](https://i.imgur.com/HvcRHvc.gif)
+
+Confirm
+![](https://i.imgur.com/KecwGYW.gif)
