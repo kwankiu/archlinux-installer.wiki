@@ -2,6 +2,10 @@
 
 ## Flashing images (Recommended)
 
+### For All devices
+
+Our [prebuilt image](https://github.com/kwankiu/archlinux-installer/releases/latest) are available for downloads, you can flash it (using [RPI Imager](https://www.raspberrypi.com/software/), [balenaEtcher](https://etcher.balena.io/), etc) to your storage device.
+
 ### Radxa Rock 5 series
 
 Images for Radxa Rock 5 series are available on the [RPI Imager repository](https://forum.radxa.com/t/i-made-a-community-images-repository-for-rpi-imager/20080).
@@ -19,10 +23,6 @@ There are no images available for Asahi.
 ~~However, you can install Arch Linux ARM using the dev version of Asahi Installer. After that, you can download and run this installer.~~
 
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
-
-### For All devices
-
-Our [prebuilt image](https://github.com/kwankiu/archlinux-installer/releases/latest) are available for downloads, you can flash it (using [RPI Imager](https://www.raspberrypi.com/software/), [balenaEtcher](https://etcher.balena.io/), etc) to your storage device.
 
 
 
