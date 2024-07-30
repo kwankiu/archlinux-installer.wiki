@@ -21,7 +21,7 @@ chmod +x /usr/bin/*
 mkdir -p /usr/lib/installer/.acu/config
 curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml /usr/lib/installer/.acu/config/config.yaml
 ```
-# Run this installer
+4. Run this installer
 ```
 installer
 ```
