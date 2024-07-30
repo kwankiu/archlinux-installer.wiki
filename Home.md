@@ -4,6 +4,8 @@ This is where you will be able to find instructions on using the installer, boot
 ## About this project
 ![alt archlinux-arm logo](https://archlinuxarm.org/public/images/alarm.png)
 ### This project ([archlinux-installer](https://github.com/kwankiu/archlinux-installer)) is a community-built Arch Linux Installer for ARM (Aarch64) based devices
+
+[![Total Github Downloads](https://img.shields.io/github/downloads/kwankiu/archlinux-installer/total.svg?&color=E95420&label=Total%20Downloads)](https://github.com/kwankiu/archlinux-installer/releases)
 [![Sponsor This Project](https://img.shields.io/badge/Sponsor%20This%20Project-4CAF50)](https://github.com/sponsors/kwankiu)
 
 ## Overview of this wiki
@@ -26,11 +28,11 @@ This is where you will be able to find instructions on using the installer, boot
 - NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - ~~ArmSoM Sige Series (Sige7)~~
-![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - ~~FydeTab Duo~~
-![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
 ### Raspberry Pi (boardcom)
 - Raspberry Pi (4B/5B/Zero 2W & other aarch64 model)
