@@ -6,6 +6,8 @@ Boot to the image you just flashed:
 2. The installer may reboot your system once to install some required packages.
 3. Then you should be welcomed with the installer's main menu.
 
+<img src="https://i.imgur.com/hHD6wKi.jpeg" width="850">
+
 ## Connect to a network
 - If you are using Ethernet, wait until you see `Internet Connected` on the top right corner.
 - If you are using WiFi, head to `Network Options -> Connect to a WiFi` and connect your device to a WiFi with internet access.
