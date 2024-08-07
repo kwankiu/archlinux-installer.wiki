@@ -62,3 +62,6 @@ Notes: Select the `(Recommended)` option if you are not sure about which kernel 
 
 ## Installation
 
+#### Next Section: General
+[![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
+[![Next Page](https://img.shields.io/badge/Next%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General)
