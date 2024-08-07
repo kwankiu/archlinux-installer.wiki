@@ -1,3 +1,6 @@
+## Contents
+
+
 [Home](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
 ***
 [Supported devices](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Supported-devices)
