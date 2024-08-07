@@ -39,3 +39,5 @@ Adding support to a device/platform would requires some amount of work depending
 	 - the necessary firmware/drivers as well as post installation (if required)
 - You can start by editing the [configuration files](https://github.com/kwankiu/archlinux-installer/tree/main/config) as well as the [build workflows](https://github.com/kwankiu/archlinux-installer/tree/main/.github/workflows)
 - It is recommended to open a github discussion before you make a pull request
+
+[![Next Page](https://img.shields.io/badge/Next%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
