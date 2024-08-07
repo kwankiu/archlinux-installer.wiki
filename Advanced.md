@@ -58,3 +58,6 @@ bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer-
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer-rock5/main/archlinux-installer) --dev
 ```
+
+#### Oops! You have reached the end of this Wiki
+[![Back to Home Page](https://img.shields.io/badge/Back%20to%20Home%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
