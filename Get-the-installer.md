@@ -1,6 +1,6 @@
 # Get the installer
 
-## Flashing images (Recommended)
+## Option 1 : Prebuilt images (Recommended)
 
 ### For All devices
 
@@ -24,9 +24,29 @@ There are no images available for Asahi.
 
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
+## Option 2 : Run the installer manually (Advanced)
 
+1. Start from a clean Arch Linux ARM rootfs, optionally install:
+- `dialog` (TUI Support)
+- `wpa_supplicant` (WiFi Support)
+- `growpart` (Resize Partition)
+2. Login as `root`
+3. Get this installer
+```
+# Download the Installer 
+curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/arch-installer /usr/bin/installer
+curl -LO https://raw.githubusercontent.com/kwankiu/acu/main/acu /usr/bin/acu
+chmod +x /usr/bin/*
+# Download Installer Configuration File
+mkdir -p /usr/lib/installer/.acu/config
+curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml /usr/lib/installer/.acu/config/config.yaml
+```
+4. Run this installer
+```
+installer
+```
 
-## The `create-installation-media` tool (Advanced)
+## Option 3: The `create-installation-media` tool (Advanced)
 
 You can build your own image or flash the Installer to your disk directly by executing the following command:
 
