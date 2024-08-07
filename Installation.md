@@ -40,7 +40,7 @@ Notes: Select the `(Recommended)` option if you are not sure about which kernel 
 
 ![Installation Summary](https://i.imgur.com/KecwGYW.gif)
 
-# Troubleshooting
+## Troubleshooting
 
 1. If your first boot shows a user login screen instead, login to root/root and run `installer`.
 
