@@ -57,3 +57,7 @@ bash  <(curl  -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installe
 ```
 
   Usage can be found [here](https://github.com/kwankiu/archlinux-installer/wiki/Advanced).
+
+#### Next Section: Installation
+[![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Supported devices)
+[![Next Page](https://img.shields.io/badge/Next%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
