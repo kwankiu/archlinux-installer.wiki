@@ -1,11 +1,13 @@
-* [Supported devices](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Supported-devices)
+[Home](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
 ***
-* [Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
+[Supported devices](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Supported-devices)
 ***
-* [Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
+[Get the installer](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
 ***
-* [General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General)
+[Installation](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
 ***
-* [Configuration Utility](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Configuration-Utility)
+[General](https://github.com/kwankiu/archlinux-installer-rock5/wiki/General)
 ***
-* [Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced)
+[Configuration Utility](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Configuration-Utility)
+***
+[Advanced](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Advanced)
