@@ -89,3 +89,7 @@ print status of AP6275P bluetooth script
 ```
 sudo systemctl status bt_ap6275p.service
 ```
+
+#### Next Section: Configuration Utility
+[![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Installation)
+[![Next Page](https://img.shields.io/badge/Next%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Configuration-Utility)
