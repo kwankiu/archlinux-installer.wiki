@@ -1,30 +1,10 @@
 # Installation
 ## Launch the installer
 
-### Option 1 : Bootable images
-Boot to the image you just flashed, the system may reboot once to install some required packages, then you should be welcomed with the installer's main menu.
-
-### Option 2 : Run the installer manually (Advanced)
-
-1. Start from a clean Arch Linux ARM rootfs, optionally install:
-- `dialog` (TUI Support)
-- `wpa_supplicant` (WiFi Support)
-- `growpart` (Resize Partition)
-2. Login as `root`
-3. Get this installer
-```
-# Download the Installer 
-curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/arch-installer /usr/bin/installer
-curl -LO https://raw.githubusercontent.com/kwankiu/acu/main/acu /usr/bin/acu
-chmod +x /usr/bin/*
-# Download Installer Configuration File
-mkdir -p /usr/lib/installer/.acu/config
-curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml /usr/lib/installer/.acu/config/config.yaml
-```
-4. Run this installer
-```
-installer
-```
+Boot to the image you just flashed:
+1. Power ON your Device with the **Storage Device** and **Network Device** plugged in.
+2. The installer may reboot your system once to install some required packages.
+3. Then you should be welcomed with the installer's main menu.
 
 ## Connect to a network
 - If you are using Ethernet, wait until you see `Internet Connected` on the top right corner.
@@ -60,7 +40,19 @@ Notes: Select the `(Recommended)` option if you are not sure about which kernel 
 
 ![Installation Summary](https://i.imgur.com/KecwGYW.gif)
 
-## Installation
+# Troubleshooting
+
+1. If your first boot shows a user login screen instead, login to root/root and run `installer`.
+
+2. If you get stuck while rebooting, unplug the power and power it on manually.
+
+3. For WiFi support, please refer to [linux-firmware](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/), [USB WiFi Support](https://github.com/morrownr/USB-WiFi/blob/main/home/USB_WiFi_Adapters_that_are_supported_with_Linux_in-kernel_drivers.md) & [Joshua's firmware](https://github.com/Joshua-Riek/firmware) (for rockchip SBCs) for supported WiFi adapter.
+
+4. During the installation, your system may reboot serveral times.
+
+5. Sometimes you may need to connect to WiFi again after a reboot.
+
+6. After the installation finishes, you will need to connect to WiFi again.
 
 #### Next Section: General
 [![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Get-the-installer)
