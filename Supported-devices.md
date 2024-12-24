@@ -6,7 +6,6 @@
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - Khadas Edge Series (Edge 1/2)
 - Orange Pi 5 series (Orange Pi 5/5B/5 Plus/5 Pro/5 Max/CM5)
-![Testers Needed](https://img.shields.io/badge/Testers%20Needed%20for%20New%20Boards-F44336)
 - NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - ~~ArmSoM Sige Series (Sige7/Aim7/W3)~~
