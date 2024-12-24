@@ -59,10 +59,11 @@ bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/
 ```
 
 Create an Arch Linux Installer image (.img) with the following options:
-Model: Radxa Rock 5B (the model name can be found at the GitHub workflow's matrix)
-Kernel: linux-aarch64-rockchip-bsp6.1-joshua-git (this package should be one of the package available on the repo defined at `adrepourl`)
-Firmware Package: linux-firmware-joshua-git (this package should be one of the package available on the repo defined at `adrepourl`)
-Bootloader: u-boot + extlinux (u-boot needs to be extracted to an accessible folder, in this example, it is located at `$pwd/usr/lib/u-boot`)
+
+- Model: Radxa Rock 5B (the model name can be found at the GitHub workflow's matrix)
+- Kernel: linux-aarch64-rockchip-bsp6.1-joshua-git (this package should be one of the package available on the repo defined at `adrepourl`)
+- Firmware Package: linux-firmware-joshua-git (this package should be one of the package available on the repo defined at `adrepourl`)
+- Bootloader: u-boot + extlinux (u-boot needs to be extracted to an accessible folder, in this example, it is located at `$pwd/usr/lib/u-boot`)
 
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media) --model=radxa-rock-5b -c --kernel=linux-aarch64-rockchip-bsp6.1-joshua-git --addpkg=linux-firmware-joshua-git --bootfirmware=usr/lib/u-boot
