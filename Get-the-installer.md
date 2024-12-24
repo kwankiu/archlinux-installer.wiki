@@ -48,15 +48,9 @@ installer
 
 ## Option 3: The `create-installation-media` tool (Advanced)
 
-You can build your own image or flash the Installer to your disk directly by executing the following command:
+You can build your own image or flash the Installer to your disk directly by using the `create-installation-media` tool
 
-```bash
-
-bash  <(curl  -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media)
-
-```
-
-  Usage can be found [here](https://github.com/kwankiu/archlinux-installer/wiki/Advanced).
+Usage of the tool is documented at the [Advanced](https://github.com/kwankiu/archlinux-installer/wiki/Advanced) page.
 
 #### Next Section: Installation
 [![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Supported-devices)
