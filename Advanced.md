@@ -11,15 +11,22 @@ create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
 | ------------- | ------------- | ------------- |
 | `-h` or `--help` | N/A | Usage and Infomation of this Installation Tool. |
 | `-d` or `--dev` | N/A | Use latest dev version of this Installation Tool. |
-| `-k` or `--kernel` | `<kernel_name>` | Create Arch Linux using the default kernel option or specify a kernel option with the `<kernel_name>` argument. Currently, available kernel options is `rkbsp` only. |
-| `-i` or `--image` | `<image_name>` | Create a disk image with the default image name in the `out` folder or specify an image name with the `<image_name>` argument. |
+| `-i` or `--image` | `<image_name>` | Create a disk image with the default image name (<model>-archlinux-<installer>.<image_format>) in the `out` folder or specify an image name with the `<image_name>` argument. |
+| `-k` or `--kernel` | `<kernel_name>` | Create Arch Linux using the default kernel option or specify a kernel option with the `<kernel_name>` argument. |
 | `-m` or `--mtimg` | N/A | Skip partitioning and use an image instead. (When this argument is used, --image=<image_name> will become the image to be used). Notes: This workaround allows you to put an empty partitioned image in --image and skip the formatting and partitioning process. |
 | `-b` or `--bootpart` | N/A | Create Arch Linux with a seperated boot partition. |
 | `-c` or `--compress` | N/A | Compress the Disk Image to .img.xz |
 | `--size` | `<image_size>` | Set disk image size (default is 4G). |
 | `--disk` | `<disk_path>` | Create Arch Linux on the specified disk path (or the image mount point when used with -i or --image which is /dev/loop1 by default). |
 | `--bootpartstart` | `<size>` | Set Boot/Config Partition Start Sector (default is 16MiB). |
-| `--bootpartend` | `<size>` | Set Boot/Config Partition End Sector (default is 500MiB for Config or 32MiB for Boot). |
+| `--bootpartend` | `<size>` | Set Boot/Config Partition End Sector (default is 32MiB for Config or 500MiB for Boot). |
+| `--addpkg` | `<package_name>` | Get extra packages from repo (same as where it gets kernel packages) that is installed during first boot. |
+| `--adrepourl` | `<url>` | Use a custom repo instead of the default one, it updates the variable `adrepo_url`. |
+| `--model` | `<model>` | Set a device model to generate boot config for. |
+| `--bootfirmware` | `<path>` | Flash a boot firmware to the target disk or image. The specified path must be `.img` file or a directory that contains `idbloader.img` and `uboot.itb`. |
+| `--bootloader` | `<bootloader>` | Set which bootloader to use for config, available options are extlinux and grub (default is extlinux). |
+| `--installer` | `<type>` | Set which Installer to use (options: installer (default)). |
+| `--script` | `<path>` | Run an additional script in chroot. |
 
 ## Examples
 
