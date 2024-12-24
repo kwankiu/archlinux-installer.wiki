@@ -2,7 +2,7 @@
 # Usage
 
 ```
-archlinux-installer -OPTIONS or --OPTIONS=<arguments> ...
+create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
 ```
 
 ### Options
@@ -28,13 +28,13 @@ archlinux-installer -OPTIONS or --OPTIONS=<arguments> ...
 Prompt for picking installation options (Same as [Get the installer](https://github.com/kwankiu/archlinux-installer#how-to-install) section).
 
 ```
-bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/archlinux-installer)
+bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media)
 ```
 OR
 
 Install on a disk (replace /dev/nvme0n1 with yours) with the default Kernel option.
 ```
-bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/archlinux-installer) --disk=/dev/nvme0n1 -k
+bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media) --disk=/dev/nvme0n1 -k
 ```
 
 #### Create an image
@@ -42,21 +42,21 @@ bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/
 Create an Arch Linux Installer image (.img) with the default Kernel option.
 
 ```
-bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/archlinux-installer) -i -k
+bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media) -i -k
 ```
 OR
 
 Create an Arch Linux Installer image (.img) with a custom image name and size using the default Kernel option.
 
 ```
-bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/archlinux-installer) --image=myarchinstaller.img --size=4G -k
+bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media) --image=myarchinstaller.img --size=4G -k
 ```
 
 #### Using the dev branch version
 #### (WARNING: the dev branch is not tested and may be broken.)
 
 ```
-bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/archlinux-installer) --dev
+bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media) --dev
 ```
 
 #### Oops! You have reached the end of this Wiki
