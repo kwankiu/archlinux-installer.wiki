@@ -1,4 +1,3 @@
-## TO BE UPDATED
 # Usage of the `create-installation-media` tool
 
 ```
