@@ -25,7 +25,7 @@ create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
 
 #### Install on a disk
 
-Prompt for picking installation options (Same as [Get the installer](https://github.com/kwankiu/archlinux-installer#how-to-install) section).
+Prompt for picking installation options (The interactive menu is currently outdated, it may not work).
 
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/create-installation-media)
