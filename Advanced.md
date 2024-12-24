@@ -1,5 +1,5 @@
 ## TO BE UPDATED
-# Usage
+# Usage of the `create-installation-media` tool
 
 ```
 create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
