@@ -25,7 +25,6 @@ create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
 | `--model` | `<model>` | Set a device model to generate boot config for. |
 | `--bootfirmware` | `<path>` | Flash a boot firmware to the target disk or image. The specified path must be `.img` file or a directory that contains `idbloader.img` and `uboot.itb`. |
 | `--bootloader` | `<bootloader>` | Set which bootloader to use for config, available options are extlinux and grub (default is extlinux). |
-| `--installer` | `<type>` | Set which Installer to use (options: installer (default)). |
 | `--script` | `<path>` | Run an additional script in chroot. |
 
 ## Examples
