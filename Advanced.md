@@ -11,6 +11,7 @@ create-installation-media -OPTIONS or --OPTIONS=<arguments> ...
 | `-h` or `--help` | N/A | Usage and Infomation of this Installation Tool. |
 | `-d` or `--dev` | N/A | Use latest dev version of this Installation Tool. |
 | `-i` or `--image` | `<image_name>` | Create a disk image with the default image name (<model>-archlinux-<installer>.<image_format>) in the `out` folder or specify an image name with the `<image_name>` argument. |
+| `--vmimages` | `<format1,format2,...>` | Generate Virtual Machine images, check qemu-img for supported formats, you may specify more than one format separated by comma. |
 | `-k` or `--kernel` | `<kernel_name>` | Create Arch Linux using the default kernel option or specify a kernel option with the `<kernel_name>` argument. |
 | `-m` or `--mtimg` | N/A | Skip partitioning and use an image instead. (When this argument is used, --image=<image_name> will become the image to be used). Notes: This workaround allows you to put an empty partitioned image in --image and skip the formatting and partitioning process. |
 | `-b` or `--bootpart` | N/A | Create Arch Linux with a seperated boot partition. |
