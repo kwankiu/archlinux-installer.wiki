@@ -8,10 +8,15 @@
 - Orange Pi 5 series (Orange Pi 5/5B/5 Plus/5 Pro/5 Max/CM5)
 - NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
-- ~~ArmSoM Sige Series (Sige7/Aim7/W3)~~
+- ArmSoM Sige Series (Sige7/Aim7/W3)
+
+- Radxa Rock 3 series (Rock 3A/3B/3C/CM3)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
-- ~~FydeTab Duo~~
+- Radxa Rock 4 series (Rock 4A/4A+/4B/4B+/4C+/4SE)
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
+- FydeTab Duo
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
