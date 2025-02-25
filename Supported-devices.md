@@ -34,7 +34,7 @@
 ![Planned](https://img.shields.io/badge/Planned-4CAF50)
 
 ### Raspberry Pi (boardcom)
-- Raspberry Pi (4B/5B/Zero 2W & other aarch64 model)
+- Raspberry Pi (3A+/3B+/4B/5B/Zero 2W/CM4/CM5)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
 ### Asahi (apple silicon)
