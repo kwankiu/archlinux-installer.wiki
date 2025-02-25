@@ -39,7 +39,7 @@
 
 ### Qualcomm
 - x1e (X Elite)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-4CAF50)
 
 ### More Platforms/Devices
 Adding support to a device/platform would requires some amount of work depending on the current software support status (open source? bootloader? kernel? drivers? requires any post installation? etc.) of that platform. There are a few ways to get your device/platform supported by this installer.
