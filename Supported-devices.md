@@ -26,6 +26,8 @@
 ### Amlogic
 - Radxa Zero Series (Zero 1/2 Pro)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+- Khadas VIM Series
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ### Allwinner
 - NanoPi Neo Series (Neo 1/Air/Core/2)
