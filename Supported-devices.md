@@ -24,10 +24,14 @@
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
 ### Amlogic
+- Radxa Zero Series (Zero 1/2 Pro)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ### Allwinner
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+- NanoPi Neo Series (Neo 1/Air/Core/2)
+![Planned](https://img.shields.io/badge/Planned-4CAF50)
+- Orange Pi Zero Series (Zero 1/Plus/Plus2/2/2W/3)
+![Planned](https://img.shields.io/badge/Planned-4CAF50)
 
 ### Raspberry Pi (boardcom)
 - Raspberry Pi (4B/5B/Zero 2W & other aarch64 model)
