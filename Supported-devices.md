@@ -23,12 +23,22 @@
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
+### Amlogic
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+
+### Allwinner
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+
 ### Raspberry Pi (boardcom)
 - Raspberry Pi (4B/5B/Zero 2W & other aarch64 model)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
 ### Asahi (apple silicon)
 - Asahi (Apple Silicon Macs)
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+
+### Qualcomm
+- x1e (X Elite)
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ### More Platforms/Devices
