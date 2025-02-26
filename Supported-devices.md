@@ -1,11 +1,11 @@
 ## Supported devices:
 
 ### Rockchip
-- Radxa Rock 5 series (Rock 5A/5B/5B Plus/5C/5D/ITX/CM5/NX5)
+- Radxa Rock 5 series (Rock 5A/5B/5B+/5C/5D/ITX/ITX+/CM5/NX5)
 - Radxa Zero 3 Series (Zero 3W/3E)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - Khadas Edge Series (Edge 1/2)
-- Orange Pi 5 series (Orange Pi 5/5B/5 Plus/5 Pro/5 Max/CM5)
+- Orange Pi 5 series (Orange Pi 5/5B/5+/5 Pro/5 Max/CM5)
 - NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - ArmSoM Sige Series (Sige7/Aim7/W3)
@@ -21,7 +21,6 @@
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - FydeTab Duo
 ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
-![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 
 ### Amlogic
 - Radxa Zero Series (Zero 1/2 Pro)
