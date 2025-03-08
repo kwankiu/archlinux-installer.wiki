@@ -46,21 +46,32 @@
 - x1e (X Elite)
 ![Planned](https://img.shields.io/badge/Planned-FFC400)
 
-### More Platforms/Devices
-Adding support to a device/platform would requires some amount of work depending on the current software support status (open source? bootloader? kernel? drivers? requires any post installation? etc.) of that platform. There are a few ways to get your device/platform supported by this installer.
+### Adding Support for New Devices/Platforms
 
-#### 1. Reaching out to project maintainer
-- You can try asking if the project maintainer (currently @kwankiu) is interested in supporting a device/platform
-- For this project, you may either open a github discussion post or I can be contacted via discord (@kwankiu.)
+Bringing a new device or platform into the fold takes some effort, depending on its current software support—like open-source status, bootloader availability, kernel maintenance, drivers, and any post-install tweaks. Want to see your favorite hardware supported by this installer? Here’s how you can make it happen:
 
-#### 2. Creating a Pull Request
-- If you own the device/platform and would like to contribute, you are always welcomed to create a pull request.
-- Make sure your device/platform has:
-	 -  a compiled u-boot package or a UEFI firmware (if required)
-	 - an actively maintained kernel (either a vendor kernel or the mainline kernel)
-	 - the necessary firmware/drivers as well as post installation (if required)
-- You can start by editing the [configuration files](https://github.com/kwankiu/archlinux-installer/tree/main/config) as well as the [build workflows](https://github.com/kwankiu/archlinux-installer/tree/main/.github/workflows)
-- It is recommended to open a github discussion before you make a pull request
+#### 1. Submit a Pull Request
+- **How**: If you’ve got the device and want to contribute, jump in with a pull request! You’re always welcome to join the fun.
+- **What You’ll Need**:
+  - A compiled U-Boot package or UEFI firmware (if the device requires it).
+  - An actively maintained kernel—vendor-provided or mainline works.
+  - Necessary firmware/drivers, plus any post-install steps if needed.
+- **Where to Start**: Tweak the [configuration files](https://github.com/kwankiu/archlinux-installer/tree/main/config) and [build workflows](https://github.com/kwankiu/archlinux-installer/tree/main/.github/workflows).
+- **Tip**: Kick off a GitHub discussion first to chat about your plan—it’ll smooth the process!
+
+#### 2. Reach Out to the Project Maintainer
+- **How**: Curious if I’d tackle a specific device or platform? Ask away! I’m @kwankiu, and you can ping me via:
+  - A GitHub discussion post.
+  - Discord (@kwankiu)—drop me a line!
+- **Why**: I’m open to ideas, especially if it aligns with the project’s vibe—let’s see what we can cook up together.
+
+#### Supporting This Project
+Projects like this thrive on time, effort, and a passion for open-source—digging into hardware quirks, tweaking kernels, and crafting tools to bring Arch Linux to devices like the RK3588 and beyond. If you’d like to help keep it rolling, here’s how you can chip in:
+
+- **Donations**: Every bit helps with costs (think test hardware or late-night fuel) and keeps the project growing. Loving the installer or the CoreOS idea? A small nudge via [Ko-fi](https://ko-fi.com/kwankiu) or [GitHub Sponsors](https://github.com/sponsors/kwankiu) goes a long way—no pressure, just thanks if you do!
+- **Partnerships**: Got a device, platform, or vision to collab on? I’m keen to team up with vendors, hobbyists, or anyone eager to expand this project’s reach. Start a GitHub discussion or hit me up on Discord (@kwankiu) to brainstorm.
+
+Big thanks for being part of this—whether you’re testing, coding, or just rooting for it. Let’s keep making Linux awesome!
 
 #### Next Section: Get the Installer
 [![Prev Page](https://img.shields.io/badge/Prev%20Page-4CAF50)](https://github.com/kwankiu/archlinux-installer-rock5/wiki/Home)
