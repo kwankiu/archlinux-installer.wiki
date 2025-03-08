@@ -65,7 +65,7 @@ Bringing a new device or platform into the fold takes some effort, depending on 
   - Discord (@kwankiu)—drop me a line!
 - **Why**: I’m open to ideas, especially if it aligns with the project’s vibe—let’s see what we can cook up together.
 
-#### Supporting This Project
+### Supporting This Project
 Projects like this thrive on time, effort, and a passion for open-source—digging into hardware quirks, tweaking kernels, and crafting tools to bring Arch Linux to devices like the RK3588 and beyond. If you’d like to help keep it rolling, here’s how you can chip in:
 
 - **Donations**: Every bit helps with costs (think test hardware or late-night fuel) and keeps the project growing. Loving the installer or the CoreOS idea? A small nudge via [Ko-fi](https://ko-fi.com/kwankiu) or [GitHub Sponsors](https://github.com/sponsors/kwankiu) goes a long way—no pressure, just thanks if you do!
