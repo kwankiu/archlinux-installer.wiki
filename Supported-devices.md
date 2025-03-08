@@ -24,15 +24,15 @@
 
 ### Amlogic
 - Radxa Zero Series (Zero 1/2 Pro)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-FFC400)
 - Khadas VIM Series (VIM 3/4)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-FFC400)
 
 ### Allwinner
 - NanoPi Neo Series (Neo 1/Air/Core/2)
-![Planned](https://img.shields.io/badge/Planned-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-FFC400)
 - Orange Pi Zero Series (Zero 1/Plus/Plus2/2/2W/3)
-![Planned](https://img.shields.io/badge/Planned-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-FFC400)
 
 ### Raspberry Pi (boardcom)
 - Raspberry Pi (3A+/3B+/4B/5B/Zero 2W/CM4/CM5)
@@ -44,7 +44,7 @@
 
 ### Qualcomm
 - x1e (X Elite)
-![Planned](https://img.shields.io/badge/Planned-4CAF50)
+![Planned](https://img.shields.io/badge/Planned-FFC400)
 
 ### More Platforms/Devices
 Adding support to a device/platform would requires some amount of work depending on the current software support status (open source? bootloader? kernel? drivers? requires any post installation? etc.) of that platform. There are a few ways to get your device/platform supported by this installer.
