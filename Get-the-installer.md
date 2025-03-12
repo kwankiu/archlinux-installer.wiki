@@ -34,12 +34,12 @@ There are no images available for Asahi.
 3. Get this installer
 ```
 # Download the Installer 
-curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/arch-installer /usr/bin/installer
-curl -LO https://raw.githubusercontent.com/kwankiu/acu/main/acu /usr/bin/acu
+curl -L https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/arch-installer -o /usr/bin/installer
+curl -L https://raw.githubusercontent.com/kwankiu/acu/main/acu -o /usr/bin/acu
 chmod +x /usr/bin/*
 # Download Installer Configuration File
 mkdir -p /usr/lib/installer/.acu/config
-curl -LO https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml /usr/lib/installer/.acu/config/config.yaml
+curl -L https://raw.githubusercontent.com/kwankiu/archlinux-installer/main/config/acu_config.yaml -o /usr/lib/installer/.acu/config/config.yaml
 ```
 4. Run this installer
 ```
