@@ -3,7 +3,6 @@
 ### Rockchip
 - Radxa Rock 5 series (Rock 5A/5B/5B+/5C/5D/ITX/ITX+/CM5/NX5)
 - Radxa Zero 3 Series (Zero 3W/3E)
-![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - Khadas Edge Series (Edge 1/2)
 - Orange Pi 5 series (Orange Pi 5/5B/5+/5 Pro/5 Max/CM5)
 - NanoPi R6 Series (NanoPi R6C/R6S/NanoPC T6)
@@ -11,16 +10,12 @@
 - ArmSoM Sige Series (Sige7/Aim7/W3)
 
 - Radxa Rock 2 series (Rock 2A/2F)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - Radxa Rock 3 series (Rock 3A/3B/3C/CM3)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - Radxa Rock 4 series (Rock 4A/4A+/4B/4B+/4C+/4SE)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 ![Testers Needed](https://img.shields.io/badge/Testers%20Needed-F44336)
 - FydeTab Duo
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ### Amlogic
 - Radxa Zero Series (Zero 1/2 Pro)
@@ -40,7 +35,6 @@
 
 ### Asahi (apple silicon)
 - Asahi (Apple Silicon Macs)
-![Coming Soon](https://img.shields.io/badge/Coming%20Soon-4CAF50)
 
 ### Qualcomm
 - x1e (X Elite)
