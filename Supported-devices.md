@@ -18,15 +18,17 @@
 - FydeTab Duo
 
 ### Amlogic
-- Radxa Zero Series (Zero 1/2 Pro)
+- ~Radxa Zero Series (Zero 1/2 Pro)~
 ![Planned](https://img.shields.io/badge/Planned-FFC400)
-- Khadas VIM Series (VIM 3/4)
+- ~Khadas VIM Series (VIM 3/4)~
 ![Planned](https://img.shields.io/badge/Planned-FFC400)
 
 ### Allwinner
-- NanoPi Neo Series (Neo 1/Air/Core/2)
+- Radxa Cubie Series (A5E/A7A/A7Z)
 ![Planned](https://img.shields.io/badge/Planned-FFC400)
-- Orange Pi Zero Series (Zero 1/Plus/Plus2/2/2W/3)
+- ~NanoPi Neo Series (Neo 1/Air/Core/2)~
+![Planned](https://img.shields.io/badge/Planned-FFC400)
+- ~Orange Pi Zero Series (Zero 1/Plus/Plus2/2/2W/3)~
 ![Planned](https://img.shields.io/badge/Planned-FFC400)
 
 ### Raspberry Pi (boardcom)
